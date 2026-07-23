@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Trained model (regenerate via the training notebook)
+model/*.pkl
+
+# Secrets — never commit API keys
+.env
+*.key
+
+# PandasAI runtime artefacts
+pandasai.log
+exports/
+cache/
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

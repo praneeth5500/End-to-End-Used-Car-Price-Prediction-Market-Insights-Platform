@@ -1,0 +1,10 @@
+streamlit>=1.49.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+shap>=0.43.0
+matplotlib>=3.6.0
+numpy>=1.23.0
+plotly>=5.14.0
+pandasai>=2.0.0
+# LLM backend for PandasAI v3 — without this the "Ask the Data" tab has no LLM
+pandasai-litellm>=0.1.0
